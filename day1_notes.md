@@ -1,7 +1,7 @@
 # W1D1 Personal Notes: Git & GitHub Fundamentals
 
 ## 1. What GIT & Github Is & Why We Use It
-- **Git** is a version control tool that saves snapshots (commits) of code changes on my laptop so I can track history and undo mistakes.
+- **Git** is a version control tool that saves commits of code changes on my laptop so I can track history and undo mistakes.
 - **GitHub** hosts Git repositories online so a team can share code, work on separate branches off `main`, and review changes using Pull Requests without overwriting each other's files.
 
 ## 2. Core Commands & Concepts Covered Today
